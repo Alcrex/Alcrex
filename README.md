@@ -12,7 +12,7 @@ Currently learning and building with:
 
 Currently preparing for graduate school while exploring the field of AI and building AI-related projects.
 
-**Website:** [alcrex.github.io](alcrex.github.io)
+**Website:** [alcrex.github.io](https://alcrex.github.io)
 
 **Email:** [gufengming1217@gmail.com](gufengming1217@gmail.com)
 
