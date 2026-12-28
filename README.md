@@ -1,4 +1,4 @@
-# ***Hi there, I'm vo1d.🫂***
+# ***Hi there, I'm vo1d. 🫂***
 
 A final-year Computer Science student based in China.
 
@@ -15,6 +15,8 @@ Currently exploring:
 Building [FlowMind](https://github.com/Alcrex/FlowMind),
 a collaborative AI workflow platform.
 
-[Blog](https://alcrex.github.io) · [Email](mailto:gufengming1217@gmail.com)
+**Website:** [alcrex.github.io](https://alcrex.github.io)
+
+**Email:** [gufengming1217@gmail.com](mailto:gufengming1217@gmail.com)
 
 > ***Only one that really knows me is the mirror on the wall.***
