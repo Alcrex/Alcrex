@@ -1,19 +1,20 @@
-# ***Hi there 👋 🫂***
+# ***Hi there, I'm vo1d.🫂***
 
-Computer Science and Technology student interested in **C/C++, Python**.
+A final-year Computer Science student based in China.
 
-Currently learning and building with:
+Interested in systems programming, artificial intelligence,
+and open-source software.
 
+Currently exploring:
 
+- C/C++, Python and Linux
+- Data structures and algorithms
+- Computer vision and deep learning
+- AI infrastructure and developer tools
 
-* **C / C++ / Python**
-* Data Structures & Algorithms
-* AI / LLM applications and tooling
+Building [FlowMind](https://github.com/Alcrex/FlowMind),
+a collaborative AI workflow platform.
 
-Currently preparing for graduate school while exploring the field of AI and building AI-related projects.
-
-**Website:** [alcrex.github.io](https://alcrex.github.io)
-
-**Email:** [gufengming1217@gmail.com](gufengming1217@gmail.com)
+[Blog](https://alcrex.github.io) · [Email](mailto:gufengming1217@gmail.com)
 
 > ***Only one that really knows me is the mirror on the wall.***
